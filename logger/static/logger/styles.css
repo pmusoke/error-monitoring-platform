@@ -1,0 +1,474 @@
+html {
+    height: 100%;
+    background-color: black;
+    background-image: linear-gradient(purple, black);
+    color: white;
+}
+
+
+.big-header {
+    margin-left: 10rem;
+    border-style: solid;
+    border-color: red; 
+    text-align: center;
+    padding-bottom: 2rem;
+    border-style: none;
+    border-bottom: solid;
+    border-bottom-color: rgb(205, 198, 198);
+    border-bottom-width: 0.05rem;
+}
+
+
+.navigation-pannel-verticle {
+    border-style: solid;
+    height: 100%;
+    position: fixed;
+    border-radius: 0.3rem;
+    border-width: 0.4rem;
+    border-color: black  
+}
+
+.about-body {
+    margin-left: 10rem;
+    margin-top: 10rem;
+    border-style: solid;
+    border-color: purple; 
+    text-align: center;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    border-radius: 0.5rem;
+    border-width: 0.1rem;
+
+}
+
+.about-body p {
+    text-align: center;
+}
+
+.about-body a {
+    text-align: center;
+    color: yellow; 
+}
+
+.about-body h2 {
+    text-align: center;
+}
+
+.navigation-pannel-verticle > ul {
+    width: 9rem;
+    list-style-type: none;
+    margin: 0rem;
+    padding: 0rem;
+    height: 100%;
+    background-color: black;
+    background-image: linear-gradient(black, purple);
+    overflow: hidden;
+
+
+}
+
+
+.navigation-pannel-verticle > ul > li a {
+    display: block;
+    padding-right: 2rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    padding-left: 0rem;
+    text-decoration: none;
+    color: rgb(222, 183, 222);
+    text-align: left;
+    font-size: 1.2rem;
+}
+
+.navigation-pannel-verticle > ul > li a:hover {
+    background-color:rgb(105, 103, 103);
+
+}
+
+.active {
+    background-color: rgb(85, 79, 79);
+    color: black;
+}
+
+.registration-form {
+    border-style: solid;
+    border-color: black;
+    border-radius: 1rem;
+    background-color: rgb(78, 73, 73);
+    margin-top: 15rem;
+    margin-left: 50rem;
+    margin-right: 40rem;
+    padding-top: 2rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-bottom: 2rem;
+    text-align: left;
+    font-size: 2rem;
+}
+
+.regformone {
+    display: block;
+    border-style: solid;
+    background-color: black;
+    color: rgb(222, 183, 222);
+}
+
+.logoutbody {
+    margin-left: 10rem;
+    margin-top: 15rem;
+    border-style: solid;
+    border-color: purple; 
+    text-align: center;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    border-radius: 0.5rem;
+    border-width: 0.1rem;
+}
+
+.logoutbody a {
+    text-align: center;
+    color: yellow; 
+}
+
+.message {
+    margin-left: 0rem;
+    margin-top: 0rem;
+    text-align: left;
+    font-size: 1rem;
+    color: red;
+    font-style: bold;
+}
+
+.login-form , .new-project-form {
+        border-style: solid;
+        border-color: black;
+        border-radius: 1rem;
+        background-color: rgb(78, 73, 73);
+        margin-top: 1rem;
+        margin-left: 50rem;
+        margin-right: 40rem;
+        padding-top: 2rem;
+        padding-left: 2rem;
+        padding-right: 2rem;
+        padding-bottom: 2rem;
+        text-align: left;
+        font-size: 2rem;
+}
+
+.loginform, .project-form, .project-form-submit {
+    display: block;
+    border-style: solid;
+    background-color: black;
+    color: rgb(222, 183, 222);
+}
+
+.project-form-submit {
+    margin-top: 1rem;
+}
+
+.instructions {
+    border-style: solid;
+    border-color: red;
+    margin-left: 10rem;
+    margin-top: 1rem;
+    padding-bottom: 3rem;
+    padding-top: 1rem;
+    padding-left: 1rem;
+    border-style: none;
+    border-bottom: solid;
+    border-color: rgb(205, 198, 198);
+    border-bottom-width: 0.05rem;
+}
+
+.instructions h3 {
+    text-align: center;
+}
+
+
+.creation-form {
+    margin-top: 2rem;
+    border-style: solid;
+    border-style: none;
+}
+
+
+.download-message {
+    border-style: solid;
+    border-color: red;
+    margin-left: 10rem;
+    margin-top: 1rem;
+    text-align: center;
+    border-style: none;
+    padding-bottom: 3rem;
+    border-bottom: solid;
+    border-bottom-width: 0.05rem;
+    padding-top: 1rem;
+    border-top: solid;
+    border-top-width: 0.05rem;
+    border-color: rgb(205, 198, 198);
+}
+
+.download-message p {
+    text-align: center;
+}
+
+.download-message a {
+    text-align: center;
+    color: yellow; 
+}
+
+.project-block {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    border-style: solid;
+    border-color: black;
+    margin-left: 10rem;
+    margin-top: 4rem;
+    border-radius: 0.7rem;
+    background-color: black;
+}
+
+.project-table {
+    table-layout: fixed;
+    width: 100%;
+    text-align: left;
+    border-collapse: collapse;
+}
+
+.project-table th {
+    border-bottom: solid;
+    border-bottom-color: grey;
+    border-bottom-width: 0.2rem;
+    font-weight: bold;
+}
+
+.project-table td {
+    border-bottom: solid;
+    border-bottom-color: grey;
+    border-bottom-width: 0.15rem;
+}
+
+.project-table-link {
+    color: yellow;
+}
+
+.navigation-pannel-horizontal {
+    margin-top: 2rem;
+    margin-left: 10rem;
+    border-style: solid;
+    border-color: red;
+    border-style: none;
+    border-bottom-style: solid;
+    border-bottom-color: rgb(205, 198, 198);
+    border-bottom-width: 0.05rem;
+}
+
+.navigation-pannel-horizontal ul {
+    padding-left: 0rem;
+    margin-bottom: 0rem;
+    list-style-type: none;
+    overflow: hidden;
+}
+
+.navigation-pannel-horizontal li {
+    float: left;
+    padding-right: 1rem;
+}
+
+.navigation-pannel-horizontal ul > li > a {
+    display: block;
+    color: white;
+    text-decoration: none;
+}
+
+.navigation-pannel-horizontal > ul > li a:hover {
+    background-color:rgb(158, 0, 158);
+}
+
+
+.text-False {
+    font-weight: bold;
+    color: red;
+}
+
+.text-True {
+    font-weight: bold;
+    color: greenyellow
+}
+
+
+.viewed-is-True {
+    background-color:rgb(67, 65, 65)
+}
+
+.viewed-is-False {
+    background-color: black;
+}
+
+.project-table tr:hover {
+    background-color: silver;
+}
+
+tr.head-tr:hover {
+    background-color: black;
+}
+
+.purple-text {
+    color: rgb(219, 20, 219);
+}
+
+.purple-text-bold {
+    color: rgb(219, 20, 219);
+    font-weight: bold;
+}
+
+.red-text {
+    color: red;
+    text-decoration: underline;
+    text-decoration-color: red;
+    text-decoration-style: wavy;
+}
+
+
+.para-one {
+    margin-top: 0rem;
+    padding-top: 0rem;
+    margin-bottom: 0rem;
+}
+
+.para-two {
+    margin-top: 0rem;
+    padding-top: 0rem;
+    margin-bottom: 0rem;
+    margin-left: 0.8rem;
+}
+
+.para-three {
+    margin-top: 0rem;
+    margin-bottom: 0rem;
+    margin-left: 1.7rem;
+}
+
+.para-four {
+    margin-top: 0.2rem;
+    margin-left: 0rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 425px) {
+
+    .navigation-pannel-verticle > ul {
+        width: 3rem;
+    }
+
+    .navigation-pannel-verticle > ul > li a {
+        font-size: 0.6rem;
+    }
+
+    .big-header {
+        margin-left: 5rem;
+    }
+
+    .big-header h1 {
+        font-size: 1rem;
+    }
+
+    .big-header h2 {
+        font-size: 0.75rem;
+    }
+
+    .about-body {
+        margin-left: 5rem;
+    }
+
+    .about-body h2 {
+        font-size: 0.75rem;
+    }
+
+    .about-body {
+        font-size: 0.5rem;
+    }
+
+    .instructions {
+        margin-left: 5rem;
+    }
+
+    .instructions {
+        font-size: 0.5rem;
+    }
+
+    .instructions h3 {
+        font-size: 1.17rem;
+    }
+
+    .new-project-form {
+        margin-right: 0rem;
+        margin-left: 5rem;
+        font-size: 1rem;
+        padding-left: 1rem;
+    }
+
+    .download-message {
+        margin-left: 5rem;
+        font-size: 0.5rem;
+    }
+
+    .navigation-pannel-horizontal {
+        margin-left: 5rem;
+        font-size: 0.5rem;
+    }
+
+    .project-block {
+        margin-top: 2rem;
+        margin-left: 5rem;
+        font-size: 0.5rem;
+        word-wrap: break-word;
+    }
+
+    .project-table {
+        font-size: 0.5rem;
+        word-wrap: break-word;
+
+    }
+
+    .read-button {
+        font-size: 0.5rem;
+    }
+
+    .detailed_view {
+        font-size: 0.5rem;
+    }
+
+    .Unresolved, .Resolved, .return {
+        font-size: 0.5rem;
+    }
+
+    .logoutbody {
+        margin-left: 5rem;
+        font-size: 0.5rem;
+    }
+
+
+    .registration-form, .login-form {
+        margin-left: 5rem;
+        margin-right: 0rem;
+        font-size: 1rem;
+        padding-left: 1rem;
+    }
+
+
+
+}
+
+
+
+

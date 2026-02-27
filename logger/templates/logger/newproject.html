@@ -1,0 +1,33 @@
+{% extends "logger/layout.html" %}
+
+{% load static %}
+
+{% block body %}
+
+<div class="instructions">
+    <h3>How to use</h3>
+    <li>Once the project has been created via submission of the project name and selected platform, a link will be available, allowing you do download a helper file</li>
+    <li>You will then click on the link to download the helper file</li>
+    <li>Once downloaded, for the helper file to work, please ensure that the helper file is in the same directory as your python project</li>
+    <li>In your python file that you will be working on, you can import the helper file via "import helper.py"</li>
+    <li>To test if everything is working as it should, in your python project, enter into your code: "zero-division = 1 / 0" and assess if the error has been successfuly logged</li>
+</div>
+
+
+<div class="creation-form">
+    <form action="{% url 'newproject' %}" class="new-project-form" method="post">
+        {% csrf_token %}
+        {{ form }}
+        <input type="submit" value="Create Project" class="project-form-submit">
+    </form>
+</div>
+
+
+{% if message %}
+<div class="download-message">
+    <p>{{ message }} </p>
+    <a href="{% url 'download' link %}">Download Helper File</a>
+</div>
+{% endif %}
+
+{% endblock %}

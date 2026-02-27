@@ -1,0 +1,44 @@
+{% extends "logger/layout.html" %}
+
+{% load static %}
+
+{% block body %}
+
+<div class="navigation-pannel-horizontal">
+    <ul>
+        <li><a href="{% url 'viewprojects' user.username %}">View Projects</a></li>
+        <li><a href="{% url 'all_errors' user.username %}">All Errors</a></li>
+        <li><a href="{% url 'unresolved_errors' user.username %}">Unresolved Errors</a></li>
+        <li><a href="{% url 'resolved_errors' user.username %}">Resolved Errors </a></li>   
+    </ul>
+</div>
+
+{% if message %}
+    <div class="no-project-message">
+        <p>{{ message }}</p>
+        <a href="{% url 'newproject' %}">Create New Project</a>
+    </div>
+
+{% else %}    
+    <div class="project-block">
+        <table class="project-table">
+            <tr>
+                <th>Project Name</th>
+                <th>Project Creator</th>
+                <th>Project Platform</th>
+                <th>Project Creation</th>
+            </tr>
+            {% for project in projects %}
+            <tr>           
+                    <td>{{ project.name }}</td>
+                    <td>{{ project.creator.username }}</td>
+                    <td>{{ project.platform }}</td>
+                    <td>{{ project.timing }}</td>
+                    {% endfor %}
+            </tr>
+            
+        </table>           
+    </div>
+{% endif %}
+
+{% endblock %}

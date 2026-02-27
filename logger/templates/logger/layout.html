@@ -1,0 +1,64 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>
+            {% block title %}(Philip Musoke's Error Tracker){% endblock %}
+        </title>
+        <link href="{% static 'logger/styles.css' %}" rel="stylesheet">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        {% block script %}
+        {% endblock %}
+    </head>
+    <body>
+        <div class="navigation-pannel-verticle">
+            <ul>
+                {% if active_page == "index" %}
+                    <li class="active"><a href="{% url 'index' %}">About</a></li>
+                {% else %}
+                    <li><a href="{% url 'index' %}">About</a></li>
+                {% endif %}    
+                {% if user.is_authenticated %}    
+                    {% if active_page == "new_project" %}    
+                        <li class="active"><a href="#">Create New Project</a></li>
+                    {% else %}
+                        <li><a href="{% url 'newproject' %}">Create New Project</a></li>
+                    {% endif %}
+                    {% if active_page == "view_projects" %}
+                        <li class="active"><a href="{% url 'viewprojects' user.username %}">View Projects</a></li>    
+                    {% else %}  
+                        <li><a href="{% url 'viewprojects' user.username %}">View Projects</a></li> 
+                    {% endif %}       
+    
+                    {% if active_page == "logging out" %}
+                        <li class="active"><a href="#">Logout</a></li>
+                    {% else %}
+                        <li><a href="{% url 'loggingout' %}">Logout</a></li>
+                    {% endif %}
+                {% else %}
+                    {% if active_page == "logging in" %}
+                        <li class="active"><a href="#">Login</a></li>
+                    {% else %}
+                        <li><a href="{% url 'login_view' %}">Login</a></li>
+                    {% endif %}
+                    {% if active_page == "registration" %}
+                        <li class="active"><a href="{% url 'register' %}">Register</a></li> 
+                    {% else %}
+                        <li><a href="{% url 'register' %}">Register</a></li>
+                    {% endif %}
+                {% endif %}
+            </ul>
+        </div>
+        <div class="big-header">
+            <h1>Philip Musoke's Error Tracker</h1>
+            {% if user.is_authenticated %}
+                <h2>Logged in as {{ user.username }}</h2>
+            {% endif %}
+        </div>
+        <div class="body">
+            {% block body %}
+            {% endblock %}
+        </div>
+    </body>
+</html>

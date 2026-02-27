@@ -1,0 +1,19 @@
+{% extends "logger/layout.html" %}
+
+{% load static %}
+
+{% block body %}
+
+<form action="{% url 'register' %}" class="registration-form" method="post">
+    {% if message %}
+    <div class="message">
+        <p>{{ message }} </p>
+    </div>
+    {% endif %}
+    
+    {% csrf_token %}
+    {{ form }}
+    <input type="submit" value="Register">
+</form>
+
+{% endblock %}

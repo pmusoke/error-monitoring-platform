@@ -1,0 +1,13 @@
+{% extends "logger/layout.html" %}
+
+{% load static %}
+
+{% block body %}
+
+<div class="logoutbody">
+    <h2>Are you sure you want to log out?</h2>
+    <a href="{% url 'logout_view' %}">Logout</a>
+</div>
+
+
+{% endblock %}

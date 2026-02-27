@@ -1,0 +1,60 @@
+{% extends "logger/layout.html" %}
+
+{% load static %}
+
+{% block body %}
+
+<div class="navigation-pannel-horizontal">
+    <ul>
+        <li><a href="{% url 'viewprojects' user.username %}">View Projects</a></li>
+        <li><a href="{% url 'all_errors' user.username %}">All Errors</a></li>
+        <li><a href="{% url 'unresolved_errors' user.username %}">Unresolved Errors</a></li>
+        <li><a href="{% url 'resolved_errors' user.username %}">Resolved Errors </a></li>  
+    </ul>
+</div>
+
+{% if message %}
+    <div class="no-project-message">
+        <p>{{ message }}</p>
+    </div>
+
+{% else %}
+<div class="project-block" id="project_block">
+    <table class="project-table">
+        <tr class="head-tr">
+            <th>Project Name</th>
+            <th>Error Type</th>
+            <th>Occurance</th>
+            <th>Status</th>
+            <th></th>
+        </tr>
+        {% for error in errors %}
+            <tr id="error_id_{{ error.id }}" class="viewed-is-{{ error.viewed }}">
+                <td class="text-{{ error.addressed }}">{{ error.related_project.name }}</td>
+                <td class="text-{{ error.addressed }}">{{ error.error_type }}</td>
+                <td class="text-{{ error.addressed }}">{{ error.timing }}</td>
+                {% if error.addressed == False %}
+                    <td id="status_{{ error.id }}" class="text-{{ error.addressed }}">Unresolved</td>
+                {% else %}
+                    <td id="status_{{ error.id }}" class="text-{{ error.addressed }}">Resolved</td>
+                {% endif %}
+                {% if error.viewed == False %}
+                    <td><button id="read-button-{{ error.id }}" class="read-button">Mark As Read</button></td>
+                {% else %}
+                   <td><button id="read-button-{{ error.id }}" class="read-button">Mark As Unread</button></td>
+                {% endif %}
+            </tr>
+        {% endfor %}
+    </table>
+
+
+</div>
+{% endif %}
+
+<script id="token">'{{ csrf_token }}'</script>
+
+{% endblock %}
+
+{% block script %}
+    <script src="{% static 'logger/error.js' %}"></script>
+{% endblock %}

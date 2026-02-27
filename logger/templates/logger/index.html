@@ -1,0 +1,40 @@
+{% extends "logger/layout.html" %}
+
+{% load static %}
+
+{% block body %}
+<div class="about-body">
+            <h2>Hi There, and welcome to Philip Musoke's Error Tracker</h2>
+            <p>
+                The purpose of this application is to help users keep track of any runtime errors their programmes may experience upon deployement. 
+                With the tracking of Philip Musoke's Error Tracker, this will allow you the developer to have an undersstanding of the runtime
+                error your users experienced while running your programme ie, the error type as well as where in your code the error occured.
+            </p>
+            {% if user.is_authenticated %}
+                <p>
+                    If you are new here, and already have a registered account, you can click on Create New Project to create a new project or you 
+                    can click on the below to create your
+                    new project!
+                </p>
+                <a href="{% url 'newproject' %}">
+                    Click Me To Create A New Project!!!
+                </a>
+
+            {% else %}
+                <p>
+                    If you are new here, you can click on the register button above to register or you can click on the below link to register an 
+                    account and begin your journey!
+                </p>
+                <a href="{% url 'register' %}">
+                    Click Me To Register!!!
+                </a>
+            {% endif %}
+            <p>
+                We here at Philip Musoke's Error Tracker are ecstatic to be a part of your project and we wish you a happy coding!
+            </p>
+        </div>
+
+
+        {% csrf_token %}
+
+{% endblock %}
